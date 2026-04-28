@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import EmailRefiner from '../components/EmailRefiner.vue'
+import EmailRefiner from './components/EmailRefiner.vue'
 </script>
 
 <template>

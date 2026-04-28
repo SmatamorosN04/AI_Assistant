@@ -2,9 +2,9 @@ import { buildPrompt } from "./Prompts";
 
 
 export class AiService {
-    private readonly apiKey = process.env.GEMMA_API_KEY;
+    private readonly apiKey = process.env.GOOGLE_GENERATIVE_AI_API_KEY;
 private readonly baseUrl = "https://generativelanguage.googleapis.com/v1beta/models";
-private readonly model = "gemma-2-9b-it";
+private readonly model = "gemini-3.1-flash-lite-preview";
 
 async refineEmail(rawText: string, style: string){
     const url = `${this.baseUrl}/${this.model}:generateContent?key=${this.apiKey}`;
@@ -26,7 +26,7 @@ async refineEmail(rawText: string, style: string){
             ],
             generationConfig: {
                 temperature: 0.7,
-                maxOutputTOkens:1024,
+                maxOutputTokens:1024,
                 topP: 0.95,
             },
         }),

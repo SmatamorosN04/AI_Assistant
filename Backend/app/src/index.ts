@@ -2,6 +2,8 @@ import { Elysia, t} from 'elysia';
 import { cors } from '@elysiajs/cors';
 import { AiService } from './services/AiService';
 
+console.log("LLAVE CARGADA:", process.env.GOOGLE_GENERATIVE_AI_API_KEY);
+
 const ai = new  AiService();
 
 const app = new Elysia()

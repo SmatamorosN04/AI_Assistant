@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { useAi } from '../composables/useAi'
+import { useAi } from '../composable/useAI'
 
 const userInput = ref('')
 const selectedStyle = ref ('profesional')
@@ -12,7 +12,7 @@ const handleRefine = async () => {
   await refineEmail(userInput.value, selectedStyle.value)
 }
 
-const copyToClipboard = () =. {
+const copyToClipboard = () => {
     navigator.clipboard.writeText(refinedEmail.value)
     alert('Copiado al portapapeles')
 }
@@ -43,6 +43,8 @@ const copyToClipboard = () =. {
                         <option value="diplomático"> Diplomático</option>
                         <option value="amigable"> Amigable</option>
                         <option value="urgente"> Urgente</option>
+                        <option value="vulgar"> Agresivo</option>
+                        
                     </select>
                 </div>
 
